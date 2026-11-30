@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Muhammad Afzaal
 
-<!--
-**Afzaal3760/Afzaal3760** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MERN Stack Developer from Rahim Yar Khan, Pakistan.
 
-Here are some ideas to get you started:
+## What I do
+- MongoDB, Express.js, React, Node.js
+- TypeScript
+- REST APIs, JWT Auth, Cloudinary
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **KIP Classin Backend** — School/class management backend (TypeScript + Express + MongoDB): admin auth, students/teachers/classes/subjects, sessions & attendance, assignments & grading
+- **Chat Project** — Real-time 1-on-1 chat with WebRTC video/audio calls (MERN + Socket.io)
+- **Fitness Web** — SaaS gym management system: subscription plans, payments, training & nutrition plans, admin panel
+
+## Currently
+- Learning third-party API integration and frontend from basics
+- Open to remote web developer roles
